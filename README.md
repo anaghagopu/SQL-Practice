@@ -1,29 +1,37 @@
-SQL Practice
+# SQL Practice
 
-A collection of SQL practice questions and queries using Oracle SQL.
+A collection of SQL practice questions and queries using **Oracle SQL**.
 
-This repository contains SQL exercises based on the SCOTT schema, primarily using the EMP and DEPT tables.
+This repository contains SQL exercises based on the **SCOTT schema**, primarily using the ```EMP``` and ```DEPT``` tables.
 
-Database
+## Database Details
 
-DBMS: Oracle SQL
+- DBMS: Oracle SQL
 
-Schema: SCOTT
+- Schema: SCOTT
 
-Tables: EMP, DEPT
+- Tables: EMP, DEPT
 
-Topics Covered
+## Topics Covered
 
-Basic Queries
+1. Basic Queries
 
-WHERE Clause
+2. WHERE Clause
 
-GROUP BY
+3. GROUP BY
 
-Subqueries
+4. Subqueries
 
-Single Row Functions
+5. Single Row Functions
 
-Multiple Row Functions
+6. Multiple Row Functions
 
-Joins
+7. Joins
+   
+## Purpose
+
+- Practice SQL concepts using Oracle SQL.
+
+- Improve query-writing and problem-solving skills.
+
+- Maintain a collection of SQL solutions for future reference.
