@@ -14,7 +14,7 @@ FROM
 WHERE
     SAL > 2000;
 
---3. Display employees earning less than 3000.
+--3. Display employees earning less than 1000.
 SELECT
     *
 FROM
